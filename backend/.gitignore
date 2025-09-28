@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+
+# Environment configuration
+.env
+.env.*
+
+# Logs
+*.log
